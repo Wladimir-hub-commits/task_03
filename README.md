@@ -75,3 +75,20 @@ git cherry-pick <номер коммита из другой ветки, кот�
 - исправляем конфликт в файлах
 - git add .
 - git cherry-pick --continue
+
+### При конфликтах
+- исправляем конфликт в файлах
+- git add .
+- git cherry-pick --continue
+
+## Стереть и отменить последний коммит из истории
+### RESET
+git reset --hard HEAD~1
+git reset --soft HEAD~1 - файлы не удалятся совсем - можно закоммитить заново с исправлениями
+ОЧЕНЬ ОСТОРОЖНО
+git push origin main --force 
+ОЧЕНЬ ОСТОРОЖНО
+
+### REVERT
+git revert <хэш коммита> --no-edit -n
+git commit -m 'сообщение'
